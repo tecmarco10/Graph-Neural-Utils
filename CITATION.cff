@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+doi: "10.5281/zenodo.22718897"
+message: "If you use this software, please cite it as below."
+type: software
+title: "neural-trees: soft decision trees, hierarchical mixture of experts and statistical model comparison for Python"
+authors:
+  - family-names: Temel
+    given-names: Cagri
+    orcid: "https://orcid.org/0009-0003-3359-6939"
+repository-code: "https://github.com/cgrtml/neural-trees"
+abstract: "A scikit-learn compatible library of soft decision trees, hierarchical mixtures of experts, constructive networks and classifier comparison tests, with a PyTorch backend. The implementations start from published algorithms and depart from them where the library makes its own design choices; the original papers are listed in the repository's Citation section and should be cited alongside this software when the underlying methods are used."
+version: "0.10.0"
+date-released: 2026-11-28
+license: MIT
+keywords:
+  - soft decision trees
+  - mixture of experts
+  - interpretable machine learning
+  - model comparison
+  - pytorch
+preferred-citation:
+  type: article
+  title: "Four Ways to Grow a Classifier and Why One of Them Cannot Learn"
+  authors:
+    - family-names: Temel
+      given-names: Cagri
+      orcid: "https://orcid.org/0009-0003-3359-6939"
+  journal: "arXiv preprint"
+  year: 2026
+  doi: "10.48550/arXiv.2610.00180"
+  url: "https://arxiv.org/abs/2610.00180"
